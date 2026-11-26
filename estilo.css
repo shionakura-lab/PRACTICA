@@ -1,0 +1,298 @@
+body {
+    background: linear-gradient(135deg, #a4ff35 0%, #73c738 40%, #ddff68 100%);
+    margin: 0;
+    font-family: Arial, Helvetica, sans-serif;
+}
+.cabecera {
+    background: linear-gradient(135deg, #ffa75b 35%, #eed889 70%, #feffcd 100%);
+    min-height: 100px;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    padding: 1.5rem;
+    gap: 1rem;
+    border-radius: 20px;
+    transition: box-shadow 0.4s ease;
+}
+.cabecera:hover {
+    box-shadow: 0 8px 25px rgba(62, 22, 19, 0.5);
+}
+.logo h1 {
+    font-size: 2.5rem;
+    text-align: center;
+    color: #007146;
+    margin: 0;
+}
+.logo h1:hover {
+    color: #ffffff;
+    transform: scale(1.03);
+}
+.subtitulo {
+    text-align: center;
+    color: #F1D8B8;
+    margin: 0.3rem 0 0;
+    font-style: italic;
+}
+.nav {
+    background-color: rgba(62, 22, 19, 0.85);
+    padding: 0.6rem 1.2rem;
+    border-radius: 15px;
+    margin: 0 auto;
+    border: 1px solid #D38C3A;
+    transition: 0.3s ease;
+}
+.nav:hover {
+    background-color: #3E1613;
+    box-shadow: 0 4px 15px rgba(0,0,0,0.4);
+}
+.nav ul {
+    display: flex;
+    flex-wrap: wrap; /**celular**/
+    justify-content: center;
+    list-style: none;
+    gap: 1rem;
+    margin: 0;
+    padding: 0;
+}
+.nav a {
+    text-decoration: none;
+    padding: 0.4rem 0.8rem;
+    font-weight: bold;
+    color: #F1D8B8;
+    transition: all 0.3s ease;
+    border-radius: 10px;
+}
+.nav a:hover {
+    background-color: #D38C3A;
+    color: #3E1613;
+    transform: translateY(-3px);
+}
+.contenedor-tarjetas {
+    max-width: 1350px;
+    margin: 1.5rem auto;
+    padding: 0 1rem;
+}
+section {
+    background-color: rgba(241, 216, 184, 0.95);
+    padding: 1.5rem;
+    margin-bottom: 1.5rem;
+    border-radius: 15px;
+    color: #3E1613;
+    box-shadow: 0 4px 15px rgba(0,0,0,0.15);
+    transition: 0.3s;
+}
+section:hover {
+    box-shadow: 0 8px 25px rgba(0,0,0,0.25);
+}
+section h2 {
+    color: #7C3F20;
+    text-align: center;
+    border-bottom: 2px solid #D38C3A;
+    padding-bottom: 0.5rem;
+}
+section h2:hover {
+    color: #B56A2B;
+    letter-spacing: 2px;
+}
+.btn-principal {
+    display: inline-block;
+    margin-top: 1rem;
+    padding: 0.7rem 1.4rem;
+    background-color: #B56A2B;
+    color: white;
+    text-decoration: none;
+    font-weight: bold;
+    border-radius: 10px;
+    transition: all 0.3s ease;
+}
+.btn-principal:hover {
+    background-color: #7C3F20;
+    transform: scale(1.05);
+}
+.contenedor-tarjetas {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+    gap: 1.5rem;
+    margin-top: 1.5rem;
+}
+.producto {
+    background-color: #ffffff;
+    color: #3E1613;
+    border-radius: 12px;
+    overflow: hidden;
+    border: 2px solid transparent;
+    box-shadow: 0 3px 10px rgba(0,0,0,0.12);
+    display: flex;
+    flex-direction: column;
+    transition: all 0.35s ease;
+}
+.producto:hover {
+    background-color: #7C3F20;
+    color: white;
+    border-color: #D38C3A;
+    transform: translateY(-8px);
+}
+.producto img {
+    width: 80%;
+    height: 230px;
+    justify-content: center;
+    object-fit: cover;
+    transition: 0.4s;
+}
+
+.producto:hover img {
+    transform: scale(1.08);
+}
+
+.info-producto {
+    padding: 1.2rem;
+    display: flex;
+    flex-direction: column;
+    flex-grow: 1;
+}
+.info-producto h3 {
+    color: #7C3F20;
+    margin: 0 0 0.5rem;
+}
+.producto:hover .info-producto h3 {
+    color: #F1D8B8;
+}
+.descripcion {
+    color: #5b4436;
+    line-height: 1.5;
+    flex-grow: 1;
+}
+.producto:hover .descripcion {
+    color: #F1D8B8;
+}
+.categoria {
+    color: #B56A2B;
+    font-size: 0.8rem;
+    font-weight: bold;
+    text-transform: uppercase;
+}
+.producto:hover .categoria {
+    color: #D38C3A;
+}
+.precio {
+    color: #B56A2B;
+    font-size: 1.3rem;
+    font-weight: bold;
+    margin: 0.6rem 0;
+}
+.producto:hover .precio {
+    color: #3E1613;
+    background-color: #D38C3A;
+    padding: 0.3rem 0.7rem;
+    border-radius: 6px;
+    width: fit-content;
+}
+.btn-pedir {
+    background-color: #B56A2B;
+    color: white;
+    border: none;
+    padding: 0.7rem;
+    border-radius: 8px;
+    font-weight: bold;
+    cursor: pointer;
+    transition: 0.3s;
+}
+.btn-pedir:hover {
+    background-color: #D38C3A;
+    color: #3E1613;
+}
+form {
+    max-width: 600px;
+    margin: 0 auto;
+    display: flex;
+    flex-direction: column;
+    gap: 1rem;
+}
+.campo {
+    display: flex;
+    flex-direction: column;
+}
+label {
+    font-weight: bold;
+    color: #3E1613;
+}
+input, textarea {
+    padding: 0.7rem;
+    border: 2px solid #D38C3A;
+    border-radius: 8px;
+    font-size: 1rem;
+    font-family: inherit;
+}
+input:hover, textarea:hover {
+    border-color: #B56A2B;
+}
+input:focus, textarea:focus {
+    outline: none;
+    border-color: #7C3F20;
+    box-shadow: 0 0 8px rgba(124, 63, 32, 0.3);
+}
+.botones-form {
+    display: flex;
+    gap: 1rem;
+}
+#btn-enviar, #btn-borrar {
+    flex: 1;
+    padding: 0.8rem;
+    border: none;
+    border-radius: 8px;
+    font-weight: bold;
+    cursor: pointer;
+}
+#btn-enviar {
+    background-color: #B56A2B;
+    color: white;
+}
+#btn-enviar:hover {
+    background-color: #7C3F20;
+}
+#btn-borrar {
+    background-color: #D38C3A;
+    color: #3E1613;
+}
+#btn-borrar:hover {
+    background-color: #3E1613;
+    color: white;
+}
+.pie-pagina {
+    background-color: #3E1613;
+    color: #F1D8B8;
+    padding: 2rem 1rem 1rem;
+    margin-top: 2rem;
+    border-top: 4px solid #D38C3A;
+}
+.footer-contenido {
+    max-width: 1350px;
+    margin: 0 auto;
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+    gap: 1.5rem;
+}
+.footer-contenido div {
+    padding: 0.8rem;
+    border-radius: 10px;
+    transition: 0.3s;
+}
+.footer-contenido div:hover {
+    background-color: #7C3F20;
+    transform: translateY(-4px);
+}
+.copyright {
+    text-align: center;
+    margin-top: 1.5rem;
+    padding-top: 1rem;
+    border-top: 1px solid #B56A2B;
+}
+@media (max-width: 600px) {
+    .logo h1 {
+        font-size: 1.8rem;
+    }
+
+    .botones-form {
+        flex-direction: column;
+    }
+}

@@ -1,0 +1,179 @@
+<html>
+<head>
+	<meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+	<title>practica</title>
+	<link rel="stylesheet" type="text/css" href="estilo.css">
+</head>
+<body>
+	<header class="cabecera">
+	    <div class="logo">
+	        <h1>SANA TENTACIÓN</h1>
+	    </div>
+	    <nav class="nav">
+	        <ul>
+	            <li><a href="#inicio">INICIO</a></li>
+                <li><a href="#catalogo">CATÁLOGO</a></li>
+                <li><a href="#bebidas">BEBIDAS</a></li>
+                <li><a href="#historia">HISTORIA</a></li>
+                <li><a href="#contacto">CONTACTO</a></li>
+	        </ul>
+	    </nav>
+	</header>
+	<main class="contenedor-principal">
+		<section class="producto">
+			<h2 class="titulo">BUSCAS COMER ALGO RICO Y DIFERENTE???</h2>
+			<p>En Sana Tentación creemos que comer saludable NO tiene por qué ser aburrido.
+               Si quieres cuidar tu cuerpo, sentirte liger@ y comer delicioso… aquí estamos para ayudarte 💚
+		    </p>
+		    <a href="#catalogo" class="btn-principal">Ver nuestros planes semanales</a>
+		</section>
+	
+	<section id="catalogo">
+		<h2>CATALOGO</h2>
+		<div class="contenedor-tarjetas">
+			
+			<!--tarjetal-->
+			<article class="producto">
+				<div class="info-producto">
+				<img src="1.jpeg" alt="plan1">
+					<h3>PLAN 1 SOLO ENSALADAS</h3>
+						<P class="descripcion">5 ensaladas diferentes de lunes a viernes con ingredientes frescos y de alta calidad. ¡Ideal para mantenerte saludable y con energía! 🥗✨
+						</P>
+				BOWL
+				<span class="precio">Bs.140,00</span>
+				XL
+				<span class="precio">Bs.165,00</span>
+				<button class="btn-pedir" onclick="pedirProducto('plan1')">Hacer Pedido</button>
+                </div>
+
+			</article>
+
+			<!--tarjeta2-->
+			<article class="producto">
+				<div class="info-producto">
+				<img src="2.jpeg" alt="plan2">
+					<h3>PLAN 2 ENSALADAS Y WRAPS</h3>
+						<p class="descripcion">Disfruta de ensaladas (lunes, miércoles y viernes) y deliciosos wraps (martes y jueves) con ingredientes frescos y naturales. ¡Ideal para comer rico y saludable! 🥗🌯
+						</P>
+				BOWL
+				<span class="precio">Bs.130,00</span>
+				XL
+				<span class="precio">Bs.145,00</span> 
+				<button class="btn-pedir" onclick="pedirProducto('plan2')">Hacer Pedido</button>
+                    </div>
+			</article>
+
+			<!--tarjeta3-->
+			<article class="producto">
+				<div class="info-producto">
+				<img src="3.jpeg" alt="plan3">
+					<h3>PLAN 3 ENSALADAS + WRAPS</h3>
+						<p class="descripcion">
+						El plan mas completo para tu semana de lunes a viernes tienes una combinación completa: ensalada + wrap variados para tu almuerzo o cena. Ingredientes frescos, naturales y de alta calidad. 🥗🌯
+						</P>
+				BOWL
+				<span class="precio">Bs.255,00</span>
+				XL
+				<span class="precio">Bs.280,00</span>
+                <button class="btn-pedir" onclick="pedirProducto('plan3')">Hacer Pedido</button>
+                    </div>
+			</article>
+		</div>
+	</section>
+
+	<section id="bebidas">
+            <h2>BEBIDAS Y ACOMPAÑAMIENTOS</h2>
+            <div class="contenedor-tarjetas">
+                
+                <article class="producto">
+                    <img src="4.jpeg" alt="jamaica">
+                    <div class="info-producto">
+                        <h3>JUGO DE JAMAICA CON JENGIBRE</h3>
+                        <p class="descripcion">Acompaña tus comidas con la frescura de los jugos naturales de Sana Tentación! 🥤✨ Refrescantes, naturales y deliciosos para consentirte todos los días.</p>
+                        <span class="categoria">PRECIO</span>
+                        <span class="precio">Bs. 20,00</span>
+                    </div>
+                </article>
+
+                <article class="producto">
+                    <img src="5.jpeg" alt="ginger">
+                    <div class="info-producto">
+                        <h3>GINGER SHOT</h3>
+                        <p class="descripcion">Refrescante bebida para reforzar el sistema inmunologico</p>
+                        <span class="categoria">PRECIO</span>
+                        <span class="precio">Bs. 18,00</span>
+                    </div>
+                </article>
+
+                <article class="producto">
+                    <img src="6.jpeg" alt="brownie">
+                    <div class="info-producto">
+                        <h3>BROWNIE FIT</h3>
+                        <p class="descripcion">	queque preparado 100% saludable cero azucar cero grasas trans</p>
+                        <span class="categoria">PRECIO</span>
+                        <span class="precio">Bs. 10,00</span>
+                    </div>
+                </article>
+            </div>
+    </section>
+
+ <section id="historia" class="seccion-historia">
+            <h2>NUESTRA HISTORIA</h2>
+            <p>Sana Tentación nació con una idea simple: demostrar que comer saludable puede ser delicioso, fresco y hecho con cariño. Con el apoyo de quienes confiaron en este sueño desde el primer día, dimos un paso muy especial al abrir nuestro propio local en la Av. Arce (calle Hermanos Manchego, entre Isabel La Católica y Ex Ketal). Cada detalle está pensado para que disfrutes un momento rico y natural, porque creemos que esta historia recién comienza.</strong>.</p>
+ </section>
+
+
+		<section id="contacto" class="formulario">
+            <h2>CONTÁCTANOS Y HAZ TU PEDIDO</h2>
+            <form id="form-contacto">
+                <div class="campo">
+                    <label for="nombre">Nombre completo:</label>
+                    <input type="text" id="nombre" name="nombre" placeholder="Ej. María Pérez" required>
+                </div>
+
+                <div class="campo">
+                    <label for="email">Correo electrónico:</label>
+                    <input type="email" id="email" name="email" placeholder="correo@ejemplo.com" required>
+                </div>
+
+                <div class="campo">
+                    <label for="telefono">Teléfono / WhatsApp:</label>
+                    <input type="tel" id="telefono" name="telefono" placeholder="Ej. 70000000" required>
+                </div>
+
+                <div class="campo">
+                    <label for="mensaje">Tu pedido o consulta:</label>
+                    <textarea id="mensaje" name="mensaje" rows="4" placeholder="Escribe aquí qué torta deseas o tu consulta..." required></textarea>
+                </div>
+
+                <div class="botones-form">
+                    <button type="submit" id="btn-enviar">Enviar mensaje</button>
+                    <button type="reset" id="btn-borrar">Borrar campos</button>
+                </div>
+                <script src="practica.js"></script>
+            </form>
+        </section>
+
+    </main>
+
+       <footer class="pie-pagina">
+        <div class="footer-contenido">
+            <div>
+                <h3>SANA TENTACION</h3>
+                <p>Comer sano nunca fue tan tentador.</p>
+            </div>
+            <div>
+                <h4>Horarios de Atención</h4>
+                <p>Lunes a Viernes: 11:30 - 16:30</p>
+            </div>
+            <div>
+                <h4>Contacto</h4>
+                <p>La Paz / El Alto, Bolivia</p>
+                <p>Pedidos al WhatsApp: 62962744</p>
+            </div>
+        </div>
+        <p class="copyright">© 2026 Sana Tentacion. Todos los derechos reservados.</p>
+    </footer>
+</body>
+</html>
